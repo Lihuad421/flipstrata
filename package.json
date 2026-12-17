@@ -1,0 +1,17 @@
+{
+  "name": "flipstrata",
+  "version": "1.0.0",
+  "private": true,
+  "description": "An exact switchback experiment workbench for two-sided service marketplaces. Precommit a schedule, diagnose interference and challenge a launch decision.",
+  "license": "MIT",
+  "repository": "https://github.com/Lihuad421/flipstrata",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node serve.js",
+    "test": "node --test",
+    "bench": "node cli.js benchmark"
+  }
+}
