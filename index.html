@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>回差 FlipStrata · 双边市场实验室</title>
+    <meta
+      name="description"
+      content="按片区与时段交替测试同一批运力上的派单策略。锁定排期，验收汇总，检查师傅空等与局部损失。"
+    />
+    <meta name="theme-color" content="#f7f5ef" />
+    <link rel="icon" href="./mark.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <a class="skip" href="#content">跳至内容</a>
+    <div id="app"><p class="splash">正在核验排期… 如在本地运行，请先用 node serve.js 启动服务。</p></div>
+    <input id="reader" type="file" hidden />
+    <dialog id="modal" aria-labelledby="dialogtitle"></dialog>
+    <div id="notice" role="status" aria-live="polite"></div>
+    <noscript>需启用 JavaScript，计算仅在当前设备中进行。</noscript>
+    <script type="module" src="./studio.js"></script>
+  </body>
+</html>
