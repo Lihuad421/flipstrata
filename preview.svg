@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 476" width="1160" height="476" font-family="Arial, Microsoft YaHei, sans-serif">
+<rect width="1160" height="476" rx="15" fill="#f6f2ea"/>
+<rect x="506" y="21" width="633" height="434" rx="14" fill="#fffefa" stroke="#ddd7ce"/>
+<text x="41" y="55" font-size="20" font-weight="700" fill="#6d536e">FLIPSTRATA    /    回差</text>
+<text x="41" y="135" font-size="35" font-weight="700" fill="#302032">接单率提升的代价</text>
+<text x="41" y="176" font-size="18" font-weight="500" fill="#756473">16 对时段    ·    10,155 个有效请求</text>
+<text x="41" y="260" font-size="46" font-weight="600" fill="#17695e">+3.82 pp</text>
+<text x="280" y="260" font-size="44" font-weight="600" fill="#b93e1d">+3.07 pp</text>
+<text x="42" y="298" font-size="18" font-weight="500" fill="#655466">十分钟接单率</text>
+<text x="283" y="298" font-size="18" font-weight="500" fill="#655466">师傅空等占比</text>
+<rect x="41" y="347" width="406" height="59" rx="10" fill="#f6e2d6"/>
+<text x="59" y="384" font-size="18" font-weight="600" fill="#a13a1c">暂缓推广    /    空等增幅超过 1.50 pp</text>
+<text x="41" y="443" font-size="14" font-weight="500" fill="#847583">合成演练    ·    FS-210    ·    UTC+8</text>
+<text x="535" y="61" font-size="20" font-weight="600" fill="#332236">每个点代表同片区的一对相邻时段</text>
+<svg width="594" height="331" x="532" y="91" fill="#68596c" font-size="13" viewBox="0 0 592 330" role="group" aria-label="每个点是一对时段。横向为十分钟接单增益，向上为空等增加。点击查看。">
+ <rect x="260.4" y="197.35" width="309.6" height="83.65" fill="#e2efe7" rx="3"/>
+ <path d="M54 43 L54 281" stroke="#e5e0d8" fill="none" />
+<text x="54" y="299" text-anchor="middle" >-2</text>
+<path d="M157.2 43 L157.2 281" stroke="#b4ada6" fill="none" />
+<text x="157.2" y="299" text-anchor="middle" >0</text>
+<path d="M260.4 43 L260.4 281" stroke="#e5e0d8" fill="none" />
+<text x="260.4" y="299" text-anchor="middle" >+2</text>
+<path d="M363.6 43 L363.6 281" stroke="#e5e0d8" fill="none" />
+<text x="363.6" y="299" text-anchor="middle" >+4</text>
+<path d="M466.8 43 L466.8 281" stroke="#e5e0d8" fill="none" />
+<text x="466.8" y="299" text-anchor="middle" >+6</text>
+<path d="M570 43 L570 281" stroke="#e5e0d8" fill="none" />
+<text x="570" y="299" text-anchor="middle" >+8</text>
+ <path d="M54 281 L570 281" stroke="#e5e0d8" fill="none" />
+<text x="43" y="285" text-anchor="end" >-2</text>
+<path d="M54 233.2 L570 233.2" stroke="#b4ada6" fill="none" />
+<text x="43" y="237.2" text-anchor="end" >0</text>
+<path d="M54 185.4 L570 185.4" stroke="#e5e0d8" fill="none" />
+<text x="43" y="189.4" text-anchor="end" >+2</text>
+<path d="M54 137.6 L570 137.6" stroke="#e5e0d8" fill="none" />
+<text x="43" y="141.6" text-anchor="end" >+4</text>
+<path d="M54 89.8 L570 89.8" stroke="#e5e0d8" fill="none" />
+<text x="43" y="93.8" text-anchor="end" >+6</text>
+<path d="M54 42 L570 42" stroke="#e5e0d8" fill="none" />
+<text x="43" y="46" text-anchor="end" >+8</text>
+ <path d="M260.4 41 L260.4 281" stroke="#488575" fill="none" stroke-dasharray="4 4" stroke-width="1.5"/>
+ <path d="M54 197.35 L570 197.35" stroke="#488575" fill="none" stroke-dasharray="4 4" stroke-width="1.5"/>
+ <text x="6" y="18" text-anchor="start" class="axis">空等增幅 ↑  /  pp</text>
+<text x="585" y="323" text-anchor="end" class="axis">接单增益 →  /  pp</text>
+ <g transform="translate(347.604 187.07299999999998)">
+<title>M01 / 01　接单 +3.69 pp · 空等 +1.93 pp</title>
+<circle r="12" fill="transparent"/>
+<circle r="7.8" stroke="#fffdf9" stroke-width="1.7" fill="#694482" opacity=".94"/>
+</g>
+<g transform="translate(355.344 183.488)">
+<title>M01 / 02　接单 +3.84 pp · 空等 +2.08 pp</title>
+<circle r="12" fill="transparent"/>
+<circle r="7.8" stroke="#fffdf9" stroke-width="1.7" fill="#694482" opacity=".94"/>
+</g>
+<g transform="translate(385.788 176.796)">
+<title>M01 / 03　接单 +4.43 pp · 空等 +2.36 pp</title>
+<circle r="12" fill="transparent"/>
+<circle r="7.8" stroke="#fffdf9" stroke-width="1.7" fill="#694482" opacity=".94"/>
+</g>
+<g transform="translate(538.008 190.65800000000002)">
+<title>M01 / 04　接单 +7.38 pp · 空等 +1.78 pp</title>
+<circle r="12" fill="transparent"/>
+<circle r="7.8" stroke="#fffdf9" stroke-width="1.7" fill="#694482" opacity=".94"/>
+</g>
+<g transform="translate(293.94 187.551)">
+<title>M02 / 01　接单 +2.65 pp · 空等 +1.91 pp</title>
+<circle r="12" fill="transparent"/>
+<circle r="7.8" stroke="#fffdf9" stroke-width="1.7" fill="#287774" opacity=".94"/>
+</g>
+<g transform="translate(366.696 184.922)">
+<title>M02 / 02　接单 +4.06 pp · 空等 +2.02 pp</title>
+<circle r="12" fill="transparent"/>
+<circle r="7.8" stroke="#fffdf9" stroke-width="1.7" fill="#287774" opacity=".94"/>
+</g>
+<g transform="translate(214.476 147.399)">
+<title>M02 / 03　接单 +1.11 pp · 空等 +3.59 pp</title>
+<circle r="12" fill="transparent"/>
+<circle r="7.8" stroke="#fffdf9" stroke-width="1.7" fill="#287774" opacity=".94"/>
+</g>
+<g transform="translate(360.504 163.412)">
+<title>M02 / 04　接单 +3.94 pp · 空等 +2.92 pp</title>
+<circle r="12" fill="transparent"/>
+<circle r="7.8" stroke="#fffdf9" stroke-width="1.7" fill="#287774" opacity=".94"/>
+</g>
+<g transform="translate(464.22 110.35400000000001)">
+<title>M03 / 01　接单 +5.95 pp · 空等 +5.14 pp</title>
+<circle r="12" fill="transparent"/>
+<circle r="7.8" stroke="#fffdf9" stroke-width="1.7" fill="#e55b35" opacity=".94"/>
+</g>
+<g transform="translate(327.996 89.083)">
+<title>M03 / 02　接单 +3.31 pp · 空等 +6.03 pp</title>
+<circle r="12" fill="transparent"/>
+<circle r="7.8" stroke="#fffdf9" stroke-width="1.7" fill="#e55b35" opacity=".94"/>
+</g>
+<g transform="translate(291.876 83.58600000000001)">
+<title>M03 / 03　接单 +2.61 pp · 空等 +6.26 pp</title>
+<circle r="12" fill="transparent"/>
+<circle r="7.8" stroke="#fffdf9" stroke-width="1.7" fill="#e55b35" opacity=".94"/>
+</g>
+<g transform="translate(419.328 124.21600000000001)">
+<title>M03 / 04　接单 +5.08 pp · 空等 +4.56 pp</title>
+<circle r="12" fill="transparent"/>
+<circle r="7.8" stroke="#fffdf9" stroke-width="1.7" fill="#e55b35" opacity=".94"/>
+</g>
+<g transform="translate(303.228 181.815)">
+<title>M04 / 01　接单 +2.83 pp · 空等 +2.15 pp</title>
+<circle r="12" fill="transparent"/>
+<circle r="7.8" stroke="#fffdf9" stroke-width="1.7" fill="#b38921" opacity=".94"/>
+</g>
+<g transform="translate(326.964 192.809)">
+<title>M04 / 02　接单 +3.29 pp · 空等 +1.69 pp</title>
+<circle r="12" fill="transparent"/>
+<circle r="7.8" stroke="#fffdf9" stroke-width="1.7" fill="#b38921" opacity=".94"/>
+</g>
+<g transform="translate(329.028 192.809)">
+<title>M04 / 03　接单 +3.33 pp · 空等 +1.69 pp</title>
+<circle r="12" fill="transparent"/>
+<circle r="7.8" stroke="#fffdf9" stroke-width="1.7" fill="#b38921" opacity=".94"/>
+</g>
+<g transform="translate(344.508 161.978)">
+<title>M04 / 04　接单 +3.63 pp · 空等 +2.98 pp</title>
+<circle r="12" fill="transparent"/>
+<circle r="7.8" stroke="#fffdf9" stroke-width="1.7" fill="#b38921" opacity=".94"/>
+</g>
+ <g pointer-events="none">
+<circle cx="291.876" cy="83.58600000000001" r="12" stroke="#382735" stroke-width="1.6" fill="none"/>
+ <g transform="translate(354.34425 159.8718125)">
+<path d="M-10 0H10M0 -10V10" fill="none" stroke="#fff" stroke-width="6"/>
+<path d="M-10 0H10M0 -10V10" fill="none" stroke="#291e29" stroke-width="3"/>
+</g>
+</g>
+ </svg>
+<text x="538" y="437" font-size="15" font-weight="500" fill="#746875">＋  等权均值       绿色区域为接单和空等两项均达标</text>
+</svg>
